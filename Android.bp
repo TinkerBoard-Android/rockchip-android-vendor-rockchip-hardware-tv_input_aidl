@@ -37,6 +37,15 @@ aidl_interface {
         {
             version: "1",
             imports: [
+                "android.hardware.tv.input-V1",
+                "android.hardware.common-V2",
+                "android.media.audio.common.types-V1",
+                "android.hardware.common.fmq-V1",
+            ],
+        },
+        {
+            version: "2",
+            imports: [
                 "android.hardware.tv.input-V2",
                 "android.hardware.common-V2",
                 "android.media.audio.common.types-V1",
